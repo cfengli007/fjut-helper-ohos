@@ -1,10 +1,10 @@
 {
   "version": "2.6.0",
-  "versionCode": 26011,
-  "notes": "【通用】\n- 近期事项行布局统一：第一行「类别 · 名称」，第二行顶格显示\n  「12/8(5天) · 14周 · 14:20-16:20 · 博雅1 301 · 27号」，文案压缩不再截断。\n- 双端卡片 UI 对齐：近期安排与今日课程使用同一套行结构（纯垂直、两级字号）。\n- 发布仓库按端拆分：安卓 → fjut-helper-android，鸿蒙 → fjut-helper-ohos，\n  更新清单拆为 latest-android*.json / latest-ohos*.json。旧仓库保留不动。\n- 更新说明改为从 CHANGELOG.md 自动填充（构建时找不到对应条目会失败）。\n\n【安卓】\n- 修复 Android 12 上近期安排卡片显示「加载窗口小部件失败」：行布局里\n  嵌套的横向容器被部分启动器拒绝渲染，已改为纯垂直结构。\n- 修复今日课程卡片背景消失：跟随系统深浅色时未设置默认背景。\n- 远程列表适配器补充越界保护与准确的视图类型计数。\n\n【鸿蒙】\n- 近期安排行改为与安卓一致的垂直布局。\n\n> 测试渠道构建（debug 自更新链，不影响正式版）。\n\n新链路重跑：空仓库已初始化\n",
+  "versionCode": 26012,
+  "notes": "【安卓】\n- 桌面卡片整体重写，结构与鸿蒙版对齐：今日课程、近期安排两张卡。\n- 不再使用可滚动列表组件，改为固定行数直接铺在卡片上。此前安卓卡片\n  「加载窗口小部件失败」「只有标题能点」「考试标签被拉长」等问题都源于\n  该组件在部分安卓 12 启动器上的兼容性缺陷，现已根除。\n- 点击卡片任意位置都能打开对应页面；近期安排按最紧迫事项跳转。\n- 深浅色跟随系统自动切换，卡片背景不再丢失。\n- 超出卡片高度的课程/事项不再滚动查看，最多显示前 4 条。\n\n> 测试渠道构建（debug 自更新链，不影响正式版）。\n\n安卓卡片推倒重写（静态行布局，去掉 ListView/RemoteViewsService）\n",
   "publishedAt": "2026-12-03",
   "channel": "debug",
-  "hapUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/hap-debug/fjut-helper-v2.6.0-debug-11.hap",
-  "hapUrlFallback": "https://github.com/cfengli007/fjut-helper-ohos/releases/download/v2.6.0-debug-11/fjut-helper-v2.6.0-debug-11.hap",
-  "hapSha256": "1465bf0e0a8f05e148169a27f2a654f756a170929fbb6662bb17a875bcb14622"
+  "hapUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/hap-debug/fjut-helper-v2.6.0-debug-12.hap",
+  "hapUrlFallback": "https://github.com/cfengli007/fjut-helper-ohos/releases/download/v2.6.0-debug-12/fjut-helper-v2.6.0-debug-12.hap",
+  "hapSha256": "7cf84a16bd6cab7221d08f0dd0bd67c70e7a32a9b51a4f4ed8976eb2939926ed"
 }
