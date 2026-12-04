@@ -1,9 +1,9 @@
 {
-  "version": "2.6.0",
-  "versionCode": 49,
-  "notes": "【通用】\n- 桌面卡片正式版：今日课程、今日课程剩余课程、近期安排（考试 / 最近出分 / 校历）。\n- 卡片跟随系统深浅色自动切换，也可在 App 里强制浅色 / 深色。\n- 点卡片任意位置进入对应页面；近期安排按最紧迫事项跳转（考试 > 成绩 > 校历）。\n- 演示模式：登录页「先逛逛」或设置里开启，用本地假数据预览全部功能。\n\n【安卓】\n- 卡片支持卡内上下滑动，一屏放不下时可滚动查看全部课程与事项。\n- 卡片渲染改用 Android 12 起官方推荐的集合打包方式，不再依赖跨进程适配器，\n  彻底解决了此前「加载窗口小部件失败」「只有标题能点」「标签被拉长」等问题。\n- 卡片背景、圆角、竖条与鸿蒙版完全一致。\n\n【鸿蒙】\n- 卡片名称在系统卡片中心显示为「今日课程」「近期安排」。",
+  "version": "2.6.1",
+  "versionCode": 51,
   "publishedAt": "2026-12-04",
-  "hapUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/hap/fjut-helper-v2.6.0-ohos.hap",
-  "hapUrlFallback": "https://github.com/cfengli007/fjut-helper-ohos/releases/download/v2.6.0/fjut-helper-v2.6.0-ohos.hap",
-  "hapSha256": "79d7b0ea8a4ebb475d1f71b8748b44b36a869fe78c6a538369cf37ab6c8c81c2"
+  "notes": "- 修复点击卡片未跳到目标页面的问题：App 在后台时点卡片，页面切换不生效。\n\n---\n- 设置页新增调试模式：连点 7 次版本号开启，诊断相关功能归入其中，默认隐藏。",
+  "hapUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/hap/fjut-helper-v2.6.1-ohos.hap",
+  "hapUrlFallback": "https://github.com/cfengli007/fjut-helper-ohos/releases/download/v2.6.1/fjut-helper-v2.6.1-ohos.hap",
+  "hapSha256": "b76c3a0cfd1fae790efea57e19ebf3851e34c07def158c3568068786993bdf53"
 }
